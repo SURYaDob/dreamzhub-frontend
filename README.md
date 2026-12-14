@@ -21,6 +21,12 @@ Track revenue, ad spend, orders, stock and profit in one place.
 
 ---
 
+<div align="center">
+  <img src="docs/dashboard.png" alt="DreamzHub dashboard: KPI cards, revenue vs ad spend chart, order status donut and conversion trend" width="100%" />
+</div>
+
+---
+
 ## 📌 Overview
 
 DreamzHub is a single-page dashboard for a small e-commerce (dropshipping)
