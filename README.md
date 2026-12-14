@@ -91,7 +91,6 @@ placeholder screens, not live API connections.
 | ![Zustand](https://img.shields.io/badge/-Zustand_5-764ABC?style=flat-square&logo=redux&logoColor=white) | State, persisted to `localStorage` |
 | ![React Router](https://img.shields.io/badge/-React_Router_7-CA4245?style=flat-square&logo=reactrouter&logoColor=white) | Routing |
 | ![SheetJS](https://img.shields.io/badge/-SheetJS-1D6F42?style=flat-square&logo=microsoftexcel&logoColor=white) | Excel import and export |
-| ![jsPDF](https://img.shields.io/badge/-jsPDF-D22128?style=flat-square&logo=adobeacrobatreader&logoColor=white) | PDF export |
 
 ---
 
